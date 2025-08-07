@@ -1,0 +1,2 @@
+# 3D-Snake
+Projeto desenvolvido em React que combina uma simulação visual de uma cobra 3D feita com formas geométricas, criando um efeito de holograma, com a recriação do jogo clássico da cobrinha. A aplicação explora animações, movimentação em espaço tridimensional e lógica de jogo, utilizando os recursos de estado e renderização do React. É uma demonstração de criatividade visual aliada à interatividade e lógica de programação.
